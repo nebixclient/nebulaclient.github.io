@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nebix — Minecraft 26.3 Fabric Client</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<meta name="description" content="Nebix — 170 modules, Meteor-style ClickGUI, combat, ESP and real FPS tools for Minecraft Java 26.3.">
+<meta name="description" content="Nebix — 171 modules, Meteor-style ClickGUI, combat, ESP and real FPS tools for Minecraft Java 26.2 / 26.3.">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -113,11 +113,11 @@ footer p{font-size:13px}
 <section class="hero" id="home">
 <div><div class="badge">MINECRAFT JAVA 26.3 · FABRIC</div>
 <h1>NEBIX <span>CLIENT</span></h1>
-<p class="tag">A premium all-in-one client built for power, speed and control. 170 modules, a clean ClickGUI and genuine performance tools — all client-side.</p>
+<p class="tag">A premium all-in-one client built for power, speed and control. 171 modules, a clean ClickGUI and genuine performance tools — all client-side.</p>
 <div class="acts"><a class="btn" id="heroDownload" href="#download">Download v1 ↓</a><a class="btn ghost" href="#modules">Browse modules</a></div>
 <div class="note">RIGHT SHIFT opens the in-game GUI · Fabric Loader 0.19.3+ · Java 25</div></div>
 <div class="mock">
-<div class="mtop"><span class="brand">NEBIX CLIENT</span><span class="cnt">170 modules</span><span class="sp"></span><span class="pill">HUD Edit</span><span class="pill">Save</span><span class="pill">Website</span></div>
+<div class="mtop"><span class="brand">NEBIX CLIENT</span><span class="cnt">171 modules</span><span class="sp"></span><span class="pill">HUD Edit</span><span class="pill">Save</span><span class="pill">Website</span></div>
 <div class="mtabs"><span class="on">Com</span><span class="on">Mov</span><span>Ply</span><span>Vis</span><span>Wld</span><span>Utl</span><span>Prf</span><span>HUD</span><span>Msc</span><span>Cfg</span></div>
 <div class="mcols">
 <div class="mcol"><div class="mch"><i></i>Combat</div>
@@ -126,7 +126,7 @@ footer p{font-size:13px}
 <div class="mr"><u></u>Toggle Sprint<s>+</s></div><div class="mr"><u></u>Toggle Sneak<s>+</s></div><div class="mr on"><u></u>Zoom<s>+</s></div><div class="mr on"><u></u>Freelook<s>+</s></div><div class="mr on"><u></u>Auto Jump<s>+</s></div></div>
 </div></div>
 </section>
-<div class="stats"><div><strong>170</strong><span>Modules</span></div><div><strong>9</strong><span>Categories</span></div><div><strong>26.3</strong><span>Minecraft</span></div><div><strong>25</strong><span>Java version</span></div><div><strong id="downloadCount">0</strong><span>DOWNLOADS</span></div></div>
+<div class="stats"><div><strong>171</strong><span>Modules</span></div><div><strong>9</strong><span>Categories</span></div><div><strong>26.3</strong><span>Minecraft</span></div><div><strong>25</strong><span>Java version</span></div><div><strong id="downloadCount">0</strong><span>DOWNLOADS</span></div></div>
 <section class="sec" id="features"><h2>Everything you need</h2><p class="sub">Built as a complete modular client — not a collection of placeholder buttons.</p>
 <div class="cards">
 <div class="card"><div class="ic">⚔</div><h3>Combat system</h3><p>Kill Aura, Aim Assist, Trigger Bot, Target HUD, reach control and Team Check for Hypixel-style team colours.</p></div>
@@ -136,7 +136,7 @@ footer p{font-size:13px}
 <div class="card"><div class="ic">✦</div><h3>Movement</h3><p>Toggle Sprint, Zoom, Freelook, Fly, Jesus, Safe Walk, Speed, No Fall and two Scaffold modes.</p></div>
 <div class="card"><div class="ic">⚙</div><h3>Configuration</h3><p>Named profiles, import/export, autosave, keybinds and persistent settings across worlds and servers.</p></div>
 </div></section>
-<section class="sec" id="modules"><h2>Module library</h2><p class="sub">170 modules across 9 categories. Filter the list to find what you need.</p>
+<section class="sec" id="modules"><h2>Module library</h2><p class="sub">171 modules across 9 categories. Filter the list to find what you need.</p>
 <input class="search" id="moduleSearch" type="text" placeholder="Search modules..." autocomplete="off">
 <div class="tabs" id="tabs">
 <button class="tab on" data-cat="all">All</button><button class="tab" data-cat="combat">Combat</button><button class="tab" data-cat="movement">Movement</button><button class="tab" data-cat="render">Render</button><button class="tab" data-cat="player">Player</button><button class="tab" data-cat="world">World</button><button class="tab" data-cat="utility">Utility</button><button class="tab" data-cat="performance">Performance</button><button class="tab" data-cat="misc">Misc</button><button class="tab" data-cat="hud">HUD</button>
@@ -302,22 +302,44 @@ footer p{font-size:13px}
       <div class="mod" data-cat="hud" data-name="Clock">Clock<span>hud</span></div>
       <div class="mod" data-cat="hud" data-name="Watermark">Watermark<span>hud</span></div>
 </div></section>
-<section class="sec" id="download"><h2>Download</h2><p class="sub">One jar. Drop it into your Fabric mods folder.</p>
-<div class="dl"><div class="dlm"><div class="fi">JAR</div><div><h3>nebix-client-26.3-v41.jar</h3><p>Version 2.0 · Minecraft Java 26.3 · Client-side only</p><div class="chips"><span>407 KB</span><span>Fabric 0.19.3+</span><span>Java 25</span></div></div></div>
-<a class="btn" id="jarLink" href="nebix-client-26.3-v41.jar" download>DOWNLOAD JAR ↓</a></div>
-<div class="hash"><div><span>SHA-256</span><code>22662F94C07122AE0AA31D132CDEC3664161F581541128D2EDC168813E746380</code></div><button class="btn s ghost" id="copyHash">Copy</button></div>
-<div class="dl" style="margin-top:14px"><div class="dlm"><div class="fi" style="background:linear-gradient(135deg,#2a2a3a,#3a3a55)">API</div><div><h3>fabric-api-0.166.2+26.3.jar</h3><p>Required dependency · Fabric API for Minecraft 26.3</p><div class="chips"><span>1.7 MB</span><span>Fabric 0.166.2</span></div></div></div>
-<a class="btn ghost" href="fabric-api-0.166.2+26.3.jar" download>DOWNLOAD FABRIC API ↓</a></div>
+<section class="sec" id="download"><h2>Download</h2><p class="sub">Pick your Minecraft version. Drop the matching jar into your <code>mods</code> folder alongside the matching Fabric API.</p>
+<style>
+.vm{width:100%;border-collapse:collapse;margin-top:22px;font-size:13px}
+.vm th,.vm td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:left}
+.vm th{color:#9a96ae;font-size:10px;text-transform:uppercase;letter-spacing:1px;background:rgba(255,255,255,.02)}
+.vm td{color:#c9c6d6}
+.vm .ok{color:#7ce0a8;font-weight:700}.vm a{color:#c9a9ff;text-decoration:none;font-weight:700}.vm a:hover{text-decoration:underline}
+.vmwrap{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:26px}
+</style>
+<div class="dl"><div class="dlm"><div class="fi">26.3</div><div><h3>nebix-client-26.3-v47.jar</h3><p>Latest · Minecraft Java 26.3 · Client-side only</p><div class="chips"><span>451 KB</span><span>Fabric Loader 0.20.1</span><span>Java 25</span></div></div></div>
+<a class="btn" id="jarLink" href="nebix-client-26.3-v47.jar" download>DOWNLOAD LATEST ↓</a></div>
+<div class="hash"><div><span>SHA-256 (26.3)</span><code>533B0D9276F729293A189A62619514D47009A756EA0E2DCF1050DF036E194982</code></div><button class="btn s ghost" id="copyHash">Copy</button></div>
+<div class="vmwrap"><table class="vm"><thead><tr><th>Minecraft</th><th>Status</th><th>Loader</th><th>Fabric API</th><th>Java</th><th>Jar</th></tr></thead><tbody>
+<tr><td>26.3</td><td class="ok">Available</td><td>0.20.1</td><td>0.166.2+26.3</td><td>Java 25</td><td><a href="nebix-client-26.3-v47.jar" download>Download ↓</a></td></tr>
+<tr><td>26.2</td><td class="ok">Available</td><td>0.19.3</td><td>0.161.0+26.2</td><td>Java 25</td><td><a href="nebix-client-26.2-v47.jar" download>Download ↓</a></td></tr>
+<tr><td>26.1.2</td><td class="ok">Available</td><td>0.19.3</td><td>0.155.3+26.1.2</td><td>Java 25</td><td><a href="nebix-client-26.1.2-v47.jar" download>Download ↓</a></td></tr>
+<tr><td>1.21.11</td><td class="ok">Available</td><td>0.19.3</td><td>0.141.6+1.21.11</td><td>Java 17</td><td><a href="nebix-client-1.21.11-v47.jar" download>Download ↓</a></td></tr>
+<tr><td>1.21.8</td><td class="ok">Available</td><td>0.18.4</td><td>0.136.1+1.21.8</td><td>Java 17</td><td><a href="nebix-client-1.21.8-v47.jar" download>Download ↓</a></td></tr>
+<tr><td>1.21.5</td><td class="ok">Available</td><td>0.18.4</td><td>0.128.2+1.21.5</td><td>Java 17</td><td><a href="nebix-client-1.21.5-v47.jar" download>Download ↓</a></td></tr>
+<tr><td>1.21.4</td><td class="ok">Available</td><td>0.18.4</td><td>0.119.4+1.21.4</td><td>Java 17</td><td><a href="nebix-client-1.21.4-v47.jar" download>Download ↓</a></td></tr>
+<tr><td>1.21.1</td><td class="ok">Available</td><td>0.18.4</td><td>0.116.18+1.21.1</td><td>Java 17</td><td><a href="nebix-client-1.21.1-v47.jar" download>Download ↓</a></td></tr>
+<tr><td>1.20.6</td><td class="ok">Available</td><td>0.16.10</td><td>0.100.8+1.20.6</td><td>Java 17</td><td><a href="nebix-client-1.20.6-v47.jar" download>Download ↓</a></td></tr>
+<tr><td>1.20.4</td><td class="ok">Available</td><td>0.16.10</td><td>0.97.3+1.20.4</td><td>Java 17</td><td><a href="nebix-client-1.20.4-v47.jar" download>Download ↓</a></td></tr>
+<tr><td>1.20.1</td><td class="ok">Available</td><td>0.16.10</td><td>0.92.12+1.20.1</td><td>Java 17</td><td><a href="nebix-client-1.20.1-v47.jar" download>Download ↓</a></td></tr>
+</tbody></table></div>
+<p class="note">Every jar includes the full 171-module client. Download the Fabric API build matching your Minecraft version. Nebix is client-side; use it only where you are authorized to test.</p>
+<div class="dl" style="margin-top:14px"><div class="dlm"><div class="fi" style="background:linear-gradient(135deg,#2a2a3a,#3a3a55)">API</div><div><h3>fabric-api (match your version)</h3><p>Required dependency · link for Minecraft 26.3 shown below</p><div class="chips"><span>Fabric API</span></div></div></div>
+<a class="btn ghost" href="fabric-api-0.166.2+26.3.jar" download>DOWNLOAD FABRIC API (26.3) ↓</a></div>
 <div class="steps">
-<div class="step"><i>01</i><h4>Install Fabric</h4><p>Install Fabric Loader 0.20.1 for Minecraft 26.3 with the official installer.</p></div>
-<div class="step"><i>02</i><h4>Add Fabric API</h4><p>Place <code>fabric-api-0.166.2+26.3.jar</code> in your mods folder.</p></div>
-<div class="step"><i>03</i><h4>Add Nebix</h4><p>Copy the downloaded jar into the same <code>mods</code> folder.</p></div>
-<div class="step"><i>04</i><h4>Launch &amp; press RIGHT SHIFT</h4><p>Use Java 25, then open the ClickGUI with RIGHT SHIFT in game.</p></div>
+<div class="step"><i>01</i><h4>Install Fabric</h4><p>Install the Fabric Loader version listed in the table for your Minecraft version.</p></div>
+<div class="step"><i>02</i><h4>Add Fabric API</h4><p>Place the matching <code>fabric-api</code> jar in your <code>mods</code> folder.</p></div>
+<div class="step"><i>03</i><h4>Add Nebix</h4><p>Copy the version-matched Nebix jar into the same <code>mods</code> folder.</p></div>
+<div class="step"><i>04</i><h4>Launch &amp; press RIGHT SHIFT</h4><p>Open the ClickGUI with RIGHT SHIFT in game. Java 17 for 1.20-1.21, Java 25 for 26.x.</p></div>
 </div></section>
 <section class="sec" id="scan"><h2>Malware scan</h2><p class="sub">Malware scan (if you don't believe this, see for yourself).</p>
 <a href="https://www.virustotal.com/gui/file/889536515f1d2d02a82dba3065d12962bd64636276e082027d12f0a590443e0a" target="_blank" rel="noopener" style="display:block;margin-top:20px;border-radius:14px;overflow:hidden;border:1px solid var(--line)"><img src="scan-result.svg" alt="VirusTotal scan result: 0/62 undetected" style="display:block;width:100%;height:auto"></a></section>
 </main>
-<footer><div class="brand"><span class="mark">N</span>&nbsp;NEBIX<small>CLIENT</small></div><p>Built for Minecraft Java 26.3 · Fabric · Java 25</p>
+<footer><div class="brand"><span class="mark">N</span>&nbsp;NEBIX<small>CLIENT</small></div><p>Built for Minecraft Java 1.20.1 - 26.3 · Fabric</p>
 <div class="creator"><p>Created by <strong>@A3Iris</strong></p><div class="socials"><a href="https://discord.com/users/1452181393965584426" target="_blank">Discord</a><a href="https://discord.gg/nPGm4VuJ8N" target="_blank">Join Server</a></div></div>
 <p class="small" style="margin-top:14px;color:#ff9b9b">The only official sites for Nebix Client are <a href="https://nebixclient.github.io/nebulaclient.github.io" target="_blank" rel="noopener" style="color:#c9a9ff">nebixclient.github.io/nebulaclient.github.io</a> and <a href="https://nebixclient.pages.dev" target="_blank" rel="noopener" style="color:#c9a9ff">nebixclient.pages.dev</a>. Other sites may be malware.</p>
 <p class="small">Combat automation is intended for singleplayer or private servers where you are authorized to test. No anti-cheat evasion or unauthorized server manipulation.</p></footer>
@@ -358,15 +380,21 @@ footer p{font-size:13px}
       mock.style.transform='perspective(1000px) rotateY('+(-6+rx)+'deg) rotateX('+ry+'deg)';
     }
   };
-  var copy=document.getElementById('copyHash');
-  copy.onclick=function(){
-    var text=document.querySelector('.hash code').innerHTML;
-    if(navigator.clipboard&&navigator.clipboard.writeText){
-      navigator.clipboard.writeText(text);
-      copy.innerHTML='Copied';
-      setTimeout(function(){copy.innerHTML='Copy';},1200);
-    }
-  };
+  function wireCopy(id, hashIndex){
+    var b=document.getElementById(id);
+    if(!b) return;
+    b.onclick=function(){
+      var codes=document.querySelectorAll('.hash code');
+      var text=codes[hashIndex]?codes[hashIndex].innerHTML:'';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text);
+        b.innerHTML='Copied';
+        setTimeout(function(){b.innerHTML='Copy';},1200);
+      }
+    };
+  }
+  wireCopy('copyHash',0);
+  wireCopy('copyHash2',1);
 var jl=document.getElementById("jarLink");if(jl){var m=jl.getAttribute("href").match(/v(\d+)\.jar/);if(m){var v="v"+m[1];var vb=document.getElementById("versionBadge");if(vb)vb.innerHTML=v;var hd=document.getElementById("heroDownload");if(hd)hd.innerHTML="Download "+v+" ↓";}}var dc=document.getElementById("downloadCount");function getCount(){var x=new XMLHttpRequest();x.open("GET","https://abacus.jasoncameron.dev/get/nebixclient/downloads",true);x.onreadystatechange=function(){if(x.readyState===4&&x.status===200){try{dc.innerHTML=JSON.parse(x.responseText).value}catch(e){}}};x.send()}getCount();var dl=document.querySelector("a[download]");if(dl){dl.onclick=function(){var x=new XMLHttpRequest();x.open("GET","https://abacus.jasoncameron.dev/hit/nebixclient/downloads",true);x.onreadystatechange=function(){if(x.readyState===4&&x.status===200){try{dc.innerHTML=JSON.parse(x.responseText).value}catch(e){}}};x.send()}};
 })();
 </script>
